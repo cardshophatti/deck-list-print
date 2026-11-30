@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>はっち デッキリスト印刷</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="no-print">
+    <h1>デッキリスト印刷</h1>
+    <p>カードショップはっち</p>
+  </header>
+
+  <section class="controls no-print">
+
+    <label class="upload-button">
+      ＋ 画像を選択
+      <input type="file" id="image-input"
+        accept="image/*" multiple hidden>
+    </label>
+
+    <div id="image-count">選択中：0枚</div>
+
+    <div class="buttons">
+      <button id="clear-button">すべて削除</button>
+      <button id="print-button">印刷する</button>
+    </div>
+
+    <p class="notice">
+      A4用紙 / 88 × 63mm / 最大8枚
+      <br>
+      印刷倍率は100%に設定してください。
+    </p>
+
+  </section>
+
+  <h2 class="no-print">印刷プレビュー</h2>
+
+  <div id="preview"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
