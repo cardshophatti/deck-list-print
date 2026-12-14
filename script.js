@@ -130,8 +130,14 @@ function renderPreview() {
 
       });
 
-      item.appendChild(img);
-      item.appendChild(removeButton);
+const note = document.createElement("div");
+
+note.className = "deck-note";
+note.textContent = "※バージョンが異なる場合あり";
+
+item.appendChild(img);
+item.appendChild(note);
+item.appendChild(removeButton);
 
       page.appendChild(item);
 
